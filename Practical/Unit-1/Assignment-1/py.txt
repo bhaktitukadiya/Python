@@ -1,0 +1,109 @@
+[8:20 am, 15/7/2026] BHAKTI🌸: # Circle
+r = float(input("Enter radius: "))
+print("Area of Circle =", 3.14 * r * r)
+
+# Rectangle
+l = float(input("Enter length: "))
+w = float(input("Enter width: "))
+print("Area of Rectangle =", l * w)
+
+# Triangle
+b = float(input("Enter base: "))
+h = float(input("Enter height: "))
+print("Area of Triangle =", 0.5 * b * h)
+[8:20 am, 15/7/2026] BHAKTI🌸: p = float(input("Principal: "))
+r = float(input("Rate: "))
+t = float(input("Time: "))
+
+si = (p * r * t) / 100
+ci = p * ((1 + r / 100) ** t) - p
+
+print("Simple Interest =", si)
+print("Compound Interest =", ci)
+[8:20 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter a number: "))
+
+if n % 2 == 0:
+    print("Even")
+else:
+    print("Odd")
+[8:20 am, 15/7/2026] BHAKTI🌸: a = int(input("First: "))
+b = int(input("Second: "))
+c = int(input("Third: "))
+
+if a >= b and a >= c:
+    print("Greatest =", a)
+elif b >= a and b >= c:
+    print("Greatest =", b)
+else:
+    print("Greatest =", c)
+[8:20 am, 15/7/2026] BHAKTI🌸: year = int(input("Enter year: "))
+
+if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
+    print("Leap Year")
+else:
+    print("Not a Leap Year")
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter a number: "))
+
+for i in range(1, 11):
+    print(n, "x", i, "=", n * i)
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter N: "))
+sum = 0
+
+for i in range(1, n + 1):
+    sum += i
+
+print("Sum =", sum)
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter number: "))
+fact = 1
+
+for i in range(1, n + 1):
+    fact *= i
+
+print("Factorial =", fact)
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter number of terms: "))
+a, b = 0, 1
+
+for i in range(n):
+    print(a, end=" ")
+    a, b = b, a + b
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter number: "))
+count = 0
+
+while n > 0:
+    count += 1
+    n //= 10
+
+print("Digits =", count)
+[8:21 am, 15/7/2026] BHAKTI🌸: n = int(input("Enter number: "))
+temp = n
+rev = 0
+
+while n > 0:
+    digit = n % 10
+    rev = rev * 10 + digit
+    n //= 10
+
+if temp == rev:
+    print("Palindrome")
+else:
+    print("Not Palindrome")
+[8:21 am, 15/7/2026] BHAKTI🌸: def square_cube(n):
+    print("Square =", n * n)
+    print("Cube =", n * n * n)
+
+num = int(input("Enter number: "))
+square_cube(num)
+[8:21 am, 15/7/2026] BHAKTI🌸: def is_prime(n):
+    if n <= 1:
+        return False
+    for i in range(2, n):
+        if n % i == 0:
+            return False
+    return True
+
+num = int(input("Enter number: "))
+
+if is_prime(num):
+    print("Prime Number")
+else:
+    print("Not Prime Number")

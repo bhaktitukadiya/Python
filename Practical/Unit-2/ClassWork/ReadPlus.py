@@ -1,0 +1,5 @@
+file=open("test.txt","r+")
+file.write("Read Pluse Mode r+")
+file.seek(0)
+content=file.read()
+print(content)
