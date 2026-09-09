@@ -5,6 +5,7 @@ root=Tk()
 root.title("Radio Button")
 root.geometry("400x300")
 root.resizable(False,False)
+root.configure(bg="#CBD4DD")
 
 gen=StringVar()
 gen.set("Female")

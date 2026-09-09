@@ -91,20 +91,21 @@ def student():
                        font=("Arial",15,"bold"),
                        fg="white",
                        bg="#042648",
-                       activebackground="darkblue"
+                       activebackground="black",
+                       activeforeground="white"
                        )
-    save_btn.grid(row=3,column=0,columnspan=2,padx=10,pady=20,sticky="ew")
+    save_btn.grid(row=3,column=0,columnspan=2,padx=10,pady=10,sticky="ew")
     cancel_btn=tk.Button(card_frame,text="Cancel",
                          font=("Arial",15,"bold"),
                          fg="white",
                          bg="#042648")
-    cancel_btn.grid(row=4,column=0,columnspan=2,padx=10,pady=20,sticky="ew")
+    cancel_btn.grid(row=4,column=0,columnspan=2,padx=10,pady=2,sticky="ew")
 
 root = tk.Tk()
 root.title("Login Form")
 root.geometry("450x350")
 root.resizable(False, False)
-root.configure(bg="#7F1586")
+root.configure(bg="lightpink")
 
 
 def show_message():
@@ -122,9 +123,9 @@ btn_message = tk.Button(
     text="Show Message",
     font=("Segoe UI", 11, "bold"),
     fg="#FFFFFF",
-    bg="#531650",
-    bd=0,
-    relief="solid",
+    bg="#150B35",
+    bd=2,
+    relief="groove",
     command=show_message
 )
 btn_message.pack(pady=20)
