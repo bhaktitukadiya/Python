@@ -24,7 +24,10 @@ filemenu.add_command(label="Save As")
 filemenu.add_separator()
 filemenu.add_command(label="Exit")
 
-edit_btn=tk.Menubutton(menubar,text="Edit",font=menu_font,bg="lightgray",padx=15,pady=5)
+edit_btn=tk.Menubutton(menubar,text="Edit",
+                       font=menu_font,
+                       bg="lightgray",
+                       padx=15,pady=5)
 edit_btn.pack(side="left")
 
 editmenu=tk.Menu(edit_btn,tearoff=0,font=menu_font)

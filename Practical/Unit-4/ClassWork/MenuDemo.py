@@ -17,6 +17,13 @@ filemenu.add_command(label="New")
 filemenu.add_command(label="Close")
 filemenu.add_command(label="Save")
 filemenu.add_command(label="Save As")
+
+sub_save=tk.Menu(filemenu,tearoff=0,font=menu_font)
+filemenu.add_cascade(label="Save As",menu=sub_save)
+sub_save.add_command(label="PDF")
+sub_save.add_command(label="Word")
+sub_save.add_command(label="Excel")
+
 filemenu.add_separator()
 filemenu.add_command(label="Exit")
 
